@@ -11,7 +11,7 @@ from headless_waf_builder.utils import get_client_ip
 from .schemas import FormPageSchema, EmailFormPageSchema, FormPageUnion, ThanksPageSchema, FormPostSchema, JSONResponse
 from .tasks import send_form_page_email
 
-headless_waf_builder_api = NinjaAPI(csrf=True, docs_url='/docs', title='Headless WAF Builder API')
+headless_waf_builder_api = NinjaAPI(docs_url='/docs', title='Headless WAF Builder API')
 api = headless_waf_builder_api
 
 
